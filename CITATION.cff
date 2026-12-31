@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying study if you use the pipeline."
+type: software
+title: "EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality"
+authors:
+  - family-names: Lee
+    given-names: Min Jae
+  - family-names: Kim
+    given-names: Joung Hoon
+  - family-names: Woo
+    given-names: Tack
+  - family-names: Oh
+    given-names: Seungjae
+  - family-names: Lee
+    given-names: Won Hee
+repository-code: "https://github.com/leeminjae007/VR-Haptic-EEG"
+version: "0.1.0"

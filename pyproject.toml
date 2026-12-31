@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vr-haptic-eeg"
+version = "0.1.0"
+description = "A two-stage MCCA workflow for EEG during physical and virtual gayageum performance"
+requires-python = ">=3.11"
+readme = "README.md"
+dynamic = ["dependencies"]
+
+[project.scripts]
+vrhaptic = "vrhaptic.__main__:main"
+
+[tool.setuptools]
+packages = ["vrhaptic"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
