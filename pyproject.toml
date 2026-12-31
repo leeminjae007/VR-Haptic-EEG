@@ -3,7 +3,7 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "vr-haptic-eeg"
+name = "vr-gayageum-eeg"
 version = "0.1.0"
 description = "A two-stage MCCA workflow for EEG during physical and virtual gayageum performance"
 requires-python = ">=3.11"

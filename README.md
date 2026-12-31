@@ -1,6 +1,6 @@
 <div align="center">
 
-# VR-Haptic-EEG
+# vr-gayageum-eeg
 
 **EEG-Based Neural Signatures of Visuo-Haptic Integration in Virtual Reality**
 
@@ -15,7 +15,7 @@
 
 [Quick start](#quick-start) · [Preprocessing](matlab/README.md) · [Analysis guide](docs/analysis.md) · [Data access](#data-access) · [Citation](#citation)
 
-<img src="assets/overview.svg" width="100%" alt="Four gayageum playing conditions, one 2-second baseline per block and 24 three-second trials. Morlet wavelets, within-subject and across-subject MCCA, then mixed-effects contrasts.">
+<img src="assets/Figure3_r1_final.jpg" width="100%" alt="Thirty participants played the gayageum under Real+Prop, VR+Prop, VR+NoHaptic and VR+Vibration. Each condition began with a two-second baseline followed by 24 three-second trials with a cue one second after trial onset.">
 
 </div>
 
@@ -35,8 +35,8 @@ How do EEG responses change when a musician plucks a physical gayageum or plays 
 ## Quick start
 
 ```bash
-git clone https://github.com/leeminjae007/VR-Haptic-EEG.git
-cd VR-Haptic-EEG
+git clone https://github.com/leeminjae007/vr-gayageum-eeg.git
+cd vr-gayageum-eeg
 conda env create -f environment.yml
 conda activate vrhaptic
 python -m vrhaptic demo --out runs/demo
