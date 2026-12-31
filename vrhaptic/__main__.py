@@ -58,7 +58,9 @@ def parser():
                 "--planned", type=int, help="Number of planned recordings per condition"
             )
             sub.add_argument(
-                "--legacy-map", type=Path, help="Audit only. See docs/analysis.md before use."
+                "--legacy-map",
+                type=Path,
+                help="Audit earlier results using a CSV with subject, condition and model_id columns.",
             )
     return cli
 
